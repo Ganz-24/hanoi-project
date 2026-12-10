@@ -1,0 +1,35 @@
+{
+  "profile": "simulation",
+  "calibration_id": "SYNTHETIC-GEOMETRY-NOT-FOR-HARDWARE",
+  "coordinate_frame": "BASE",
+  "orientation_deg": [180.0, 0.0, 90.0],
+  "start_pose": [0.3, -0.3, 0.35, 180.0, 0.0, 90.0],
+  "travel_z_m": 0.35,
+  "clearance_m": 0.03,
+  "tool_below_tcp_m": 0.055,
+  "release_clearance_m": 0.001,
+  "workspace_m": {"min": [0.1, -0.45, 0.02], "max": [0.8, 0.45, 0.65]},
+  "pegs": {
+    "A": {"x": 0.4, "y": -0.18, "base_z": 0.05, "tip_z": 0.16},
+    "B": {"x": 0.4, "y": 0.0, "base_z": 0.05, "tip_z": 0.16},
+    "C": {"x": 0.4, "y": 0.18, "base_z": 0.05, "tip_z": 0.16}
+  },
+  "pieces": {
+    "1": {"thickness_m": 0.02, "grasp_offset_m": [0.05, 0.0, 0.07], "close_position": 0.9, "grasp_range": [0.32, 0.38]},
+    "2": {"thickness_m": 0.02, "grasp_offset_m": [0.06, 0.0, 0.07], "close_position": 0.9, "grasp_range": [0.39, 0.45]},
+    "3": {"thickness_m": 0.02, "grasp_offset_m": [0.07, 0.0, 0.07], "close_position": 0.9, "grasp_range": [0.46, 0.52]},
+    "4": {"thickness_m": 0.02, "grasp_offset_m": [0.08, 0.0, 0.07], "close_position": 0.9, "grasp_range": [0.53, 0.59]}
+  },
+  "gripper": {"model": "UNCONFIRMED", "open_position": 0.0, "open_tolerance": 0.02},
+  "motion": {
+    "linear_speed_m_s": 0.03,
+    "angular_speed_deg_s": 5.0,
+    "timeout_s": 30.0,
+    "position_tolerance_m": 0.002,
+    "angle_tolerance_deg": 1.0,
+    "gripper_timeout_s": 8.0,
+    "gripper_settle_s": 0.5,
+    "gripper_stability_tolerance": 0.005,
+    "poll_interval_s": 0.1
+  }
+}

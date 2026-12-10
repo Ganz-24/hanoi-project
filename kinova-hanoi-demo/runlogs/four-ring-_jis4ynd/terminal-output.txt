@@ -1,0 +1,191 @@
+
+[10:09:23] Starting board: {'A': [4, 3, 2, 1], 'B': [], 'C': []}
+[10:09:23] Checking ring 2 close target in clear air.
+[10:09:25] Jaw feedback: 0.57655
+[10:09:25] Checking ring 3 close target in clear air.
+[10:09:26] Jaw feedback: 0.55712
+[10:09:26] Checking ring 4 close target in clear air.
+[10:09:27] Jaw feedback: 0.38098
+[10:09:27] Opening jaws in clear air.
+[10:09:29] Jaw feedback: 0.00310
+[10:09:29] Transfer 1/15: ring 1, A -> B.
+[10:09:29] Aligning above A. Already in position.
+[10:09:29] Lowering to pickup.
+[10:09:31] Closing on ring 1. Taught reading: 0.70123.
+[10:09:33] Jaw feedback: 0.70254
+[10:09:33] Lifting from pickup.
+[10:09:36] Moving A -> B.
+[10:09:38] Lowering to seat.
+[10:09:42] Releasing the seated piece.
+[10:09:44] Jaw feedback: 0.00468
+[10:09:44] Retreating vertically.
+[10:09:47] Completed 1/15. 14 remaining. Board: {'A': [4, 3, 2], 'B': [1], 'C': []}
+[10:09:47] Transfer 2/15: ring 2, A -> C.
+[10:09:47] Aligning above A.
+[10:09:49] Lowering to pickup.
+[10:09:52] Closing on ring 2. Taught reading: 0.54383.
+[10:09:54] Jaw feedback: 0.57955
+[10:09:54] Lifting from pickup.
+[10:09:57] Moving A -> C.
+[10:10:00] Lowering to seat.
+[10:10:03] Releasing the seated piece.
+[10:10:05] Jaw feedback: 0.00323
+[10:10:05] Retreating vertically.
+[10:10:08] Completed 2/15. 13 remaining. Board: {'A': [4, 3], 'B': [1], 'C': [2]}
+[10:10:08] Transfer 3/15: ring 1, B -> C.
+[10:10:08] Aligning above B.
+[10:10:10] Lowering to pickup.
+[10:10:14] Closing on ring 1. Taught reading: 0.70123.
+[10:10:17] Jaw feedback: 0.70201
+[10:10:17] Lifting from pickup.
+[10:10:20] Moving B -> C.
+[10:10:22] Lowering to seat.
+[10:10:25] Releasing the seated piece.
+[10:10:27] Jaw feedback: 0.00332
+[10:10:27] Retreating vertically.
+[10:10:30] Completed 3/15. 12 remaining. Board: {'A': [4, 3], 'B': [], 'C': [2, 1]}
+[10:10:30] Transfer 4/15: ring 3, A -> B.
+[10:10:30] Aligning above A.
+[10:10:34] Lowering to pickup.
+[10:10:36] Closing on ring 3. Taught reading: 0.52241.
+[10:10:38] Jaw feedback: 0.56369
+[10:10:39] Lifting from pickup.
+[10:10:41] Moving A -> B.
+[10:10:44] Lowering to seat.
+[10:10:47] Releasing the seated piece.
+[10:10:49] Jaw feedback: 0.00337
+[10:10:49] Retreating vertically.
+[10:10:52] Completed 4/15. 11 remaining. Board: {'A': [4], 'B': [3], 'C': [2, 1]}
+[10:10:52] Transfer 5/15: ring 1, C -> A.
+[10:10:52] Aligning above C.
+[10:10:54] Lowering to pickup.
+[10:10:57] Closing on ring 1. Taught reading: 0.70123.
+[10:10:59] Jaw feedback: 0.70139
+[10:10:59] Lifting from pickup.
+[10:11:02] Moving C -> A.
+[10:11:06] Lowering to seat.
+[10:11:09] Releasing the seated piece.
+[10:11:11] Jaw feedback: 0.00341
+[10:11:11] Retreating vertically.
+[10:11:14] Completed 5/15. 10 remaining. Board: {'A': [4, 1], 'B': [3], 'C': [2]}
+[10:11:14] Transfer 6/15: ring 2, C -> B.
+[10:11:14] Aligning above C.
+[10:11:17] Lowering to pickup.
+[10:11:20] Closing on ring 2. Taught reading: 0.54383.
+[10:11:22] Jaw feedback: 0.57998
+[10:11:22] Lifting from pickup.
+[10:11:25] Moving C -> B.
+[10:11:27] Lowering to seat.
+[10:11:30] Releasing the seated piece.
+[10:11:32] Jaw feedback: 0.00335
+[10:11:32] Retreating vertically.
+[10:11:35] Completed 6/15. 9 remaining. Board: {'A': [4, 1], 'B': [3, 2], 'C': []}
+[10:11:35] Transfer 7/15: ring 1, A -> B.
+[10:11:35] Aligning above A.
+[10:11:37] Lowering to pickup.
+[10:11:40] Closing on ring 1. Taught reading: 0.70123.
+[10:11:43] Jaw feedback: 0.70107
+[10:11:43] Lifting from pickup.
+[10:11:46] Moving A -> B.
+[10:11:47] Lowering to seat.
+[10:11:50] Releasing the seated piece.
+[10:11:52] Jaw feedback: 0.00332
+[10:11:52] Retreating vertically.
+[10:11:55] Completed 7/15. 8 remaining. Board: {'A': [4], 'B': [3, 2, 1], 'C': []}
+[10:11:55] Transfer 8/15: ring 4, A -> C.
+[10:11:55] Aligning above A.
+[10:11:57] Lowering to pickup.
+[10:12:00] Closing on ring 4. Taught reading: 0.33837.
+[10:12:02] Jaw feedback: 0.38134
+[10:12:02] Lifting from pickup.
+[10:12:05] Moving A -> C.
+[10:12:08] Lowering to seat.
+[10:12:12] Releasing the seated piece.
+[10:12:13] Jaw feedback: 0.00336
+[10:12:13] Retreating vertically.
+[10:12:17] Completed 8/15. 7 remaining. Board: {'A': [], 'B': [3, 2, 1], 'C': [4]}
+[10:12:17] Transfer 9/15: ring 1, B -> C.
+[10:12:17] Aligning above B.
+[10:12:19] Lowering to pickup.
+[10:12:21] Closing on ring 1. Taught reading: 0.70123.
+[10:12:24] Jaw feedback: 0.70116
+[10:12:24] Lifting from pickup.
+[10:12:26] Moving B -> C.
+[10:12:28] Lowering to seat.
+[10:12:31] Releasing the seated piece.
+[10:12:34] Jaw feedback: 0.00362
+[10:12:34] Retreating vertically.
+[10:12:37] Completed 9/15. 6 remaining. Board: {'A': [], 'B': [3, 2], 'C': [4, 1]}
+[10:12:37] Transfer 10/15: ring 2, B -> A.
+[10:12:37] Aligning above B.
+[10:12:39] Lowering to pickup.
+[10:12:42] Closing on ring 2. Taught reading: 0.54383.
+[10:12:44] Jaw feedback: 0.57946
+[10:12:44] Lifting from pickup.
+[10:12:47] Moving B -> A.
+[10:12:49] Lowering to seat.
+[10:12:52] Releasing the seated piece.
+[10:12:54] Jaw feedback: 0.00323
+[10:12:54] Retreating vertically.
+[10:12:57] Completed 10/15. 5 remaining. Board: {'A': [2], 'B': [3], 'C': [4, 1]}
+[10:12:57] Transfer 11/15: ring 1, C -> A.
+[10:12:57] Aligning above C.
+[10:13:00] Lowering to pickup.
+[10:13:03] Closing on ring 1. Taught reading: 0.70123.
+[10:13:06] Jaw feedback: 0.70207
+[10:13:06] Lifting from pickup.
+[10:13:09] Moving C -> A.
+[10:13:12] Lowering to seat.
+[10:13:15] Releasing the seated piece.
+[10:13:17] Jaw feedback: 0.00323
+[10:13:17] Retreating vertically.
+[10:13:20] Completed 11/15. 4 remaining. Board: {'A': [2, 1], 'B': [3], 'C': [4]}
+[10:13:20] Transfer 12/15: ring 3, B -> C.
+[10:13:20] Aligning above B.
+[10:13:22] Lowering to pickup.
+[10:13:26] Closing on ring 3. Taught reading: 0.52241.
+[10:13:28] Jaw feedback: 0.56162
+[10:13:28] Lifting from pickup.
+[10:13:31] Moving B -> C.
+[10:13:33] Lowering to seat.
+[10:13:36] Releasing the seated piece.
+[10:13:38] Jaw feedback: 0.00352
+[10:13:38] Retreating vertically.
+[10:13:41] Completed 12/15. 3 remaining. Board: {'A': [2, 1], 'B': [], 'C': [4, 3]}
+[10:13:41] Transfer 13/15: ring 1, A -> B.
+[10:13:41] Aligning above A.
+[10:13:44] Lowering to pickup.
+[10:13:47] Closing on ring 1. Taught reading: 0.70123.
+[10:13:49] Jaw feedback: 0.70150
+[10:13:49] Lifting from pickup.
+[10:13:52] Moving A -> B.
+[10:13:54] Lowering to seat.
+[10:13:58] Releasing the seated piece.
+[10:14:00] Jaw feedback: 0.00298
+[10:14:00] Retreating vertically.
+[10:14:03] Completed 13/15. 2 remaining. Board: {'A': [2], 'B': [1], 'C': [4, 3]}
+[10:14:03] Transfer 14/15: ring 2, A -> C.
+[10:14:03] Aligning above A.
+[10:14:05] Lowering to pickup.
+[10:14:09] Closing on ring 2. Taught reading: 0.54383.
+[10:14:11] Jaw feedback: 0.57960
+[10:14:11] Lifting from pickup.
+[10:14:14] Moving A -> C.
+[10:14:17] Lowering to seat.
+[10:14:20] Releasing the seated piece.
+[10:14:22] Jaw feedback: 0.00379
+[10:14:22] Retreating vertically.
+[10:14:24] Completed 14/15. 1 remaining. Board: {'A': [], 'B': [1], 'C': [4, 3, 2]}
+[10:14:24] Transfer 15/15: ring 1, B -> C.
+[10:14:24] Aligning above B.
+[10:14:27] Lowering to pickup.
+[10:14:30] Closing on ring 1. Taught reading: 0.70123.
+[10:14:33] Jaw feedback: 0.70153
+[10:14:33] Lifting from pickup.
+[10:14:36] Moving B -> C.
+[10:14:38] Lowering to seat.
+[10:14:41] Releasing the seated piece.
+[10:14:43] Jaw feedback: 0.00333
+[10:14:43] Retreating vertically.
+[10:14:45] Completed 15/15. 0 remaining. Board: {'A': [], 'B': [], 'C': [4, 3, 2, 1]}
+[10:14:45] 15 transfers complete. Arm above C.

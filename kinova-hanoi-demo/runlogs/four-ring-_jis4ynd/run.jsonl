@@ -1,0 +1,190 @@
+{"time_utc": "2026-12-08T15:09:23.511655+00:00", "event": "run_started", "message": "Starting board: {'A': [4, 3, 2, 1], 'B': [], 'C': []}", "expected_state": {"A": [4, 3, 2, 1], "B": [], "C": []}}
+{"time_utc": "2026-12-08T15:09:23.535529+00:00", "event": "jaw_started", "message": "Checking ring 2 close target in clear air.", "target": 0.58}
+{"time_utc": "2026-12-08T15:09:25.761352+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.57655", "target": 0.58, "measured": 0.5765485167503357}
+{"time_utc": "2026-12-08T15:09:25.761729+00:00", "event": "jaw_started", "message": "Checking ring 3 close target in clear air.", "target": 0.56}
+{"time_utc": "2026-12-08T15:09:26.561131+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.55712", "target": 0.56, "measured": 0.5571195483207703}
+{"time_utc": "2026-12-08T15:09:26.561461+00:00", "event": "jaw_started", "message": "Checking ring 4 close target in clear air.", "target": 0.38}
+{"time_utc": "2026-12-08T15:09:27.736468+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.38098", "target": 0.38, "measured": 0.3809802532196045}
+{"time_utc": "2026-12-08T15:09:27.736719+00:00", "event": "jaw_started", "message": "Opening jaws in clear air.", "target": 0.0}
+{"time_utc": "2026-12-08T15:09:29.262195+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00310", "target": 0.0, "measured": 0.0031005856581032276}
+{"time_utc": "2026-12-08T15:09:29.262578+00:00", "event": "transfer_started", "message": "Transfer 1/15: ring 1, A -> B.", "index": 1}
+{"time_utc": "2026-12-08T15:09:29.286427+00:00", "event": "motion_skipped", "message": "Aligning above A. Already in position.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282]}
+{"time_utc": "2026-12-08T15:09:29.311964+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353657901, 0.238444284, 0.078510625, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:31.589001+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:09:33.836960+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70254", "target": 0.7, "measured": 0.7025436162948608}
+{"time_utc": "2026-12-08T15:09:33.862170+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:36.237854+00:00", "event": "motion_started", "message": "Moving A -> B.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:38.187492+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353577971, 0.156418398, 0.01354409, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:42.237876+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:09:44.538508+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00468", "target": 0.0, "measured": 0.004682849161326885}
+{"time_utc": "2026-12-08T15:09:44.563747+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:47.863763+00:00", "event": "move_committed", "message": "Completed 1/15. 14 remaining. Board: {'A': [4, 3, 2], 'B': [1], 'C': []}", "expected_state": {"A": [4, 3, 2], "B": [1], "C": []}}
+{"time_utc": "2026-12-08T15:09:47.864164+00:00", "event": "transfer_started", "message": "Transfer 2/15: ring 2, A -> C.", "index": 2}
+{"time_utc": "2026-12-08T15:09:47.888322+00:00", "event": "motion_started", "message": "Aligning above A.", "target": [0.357635915, 0.242304623, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:49.912913+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.357635915, 0.242304623, 0.059769924, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:52.463822+00:00", "event": "jaw_started", "message": "Closing on ring 2. Taught reading: 0.54383.", "target": 0.58}
+{"time_utc": "2026-12-08T15:09:54.488560+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.57955", "target": 0.58, "measured": 0.5795502662658691}
+{"time_utc": "2026-12-08T15:09:54.513662+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.357635915, 0.242304623, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:09:57.167066+00:00", "event": "motion_started", "message": "Moving A -> C.", "target": [0.35714525, 0.065480545, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:00.464110+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.35714525, 0.065480545, 0.018038973, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:03.633604+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:10:05.638998+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00323", "target": 0.0, "measured": 0.00322846882045269}
+{"time_utc": "2026-12-08T15:10:05.665332+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.35714525, 0.065480545, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:08.839244+00:00", "event": "move_committed", "message": "Completed 2/15. 13 remaining. Board: {'A': [4, 3], 'B': [1], 'C': [2]}", "expected_state": {"A": [4, 3], "B": [1], "C": [2]}}
+{"time_utc": "2026-12-08T15:10:08.839620+00:00", "event": "transfer_started", "message": "Transfer 3/15: ring 1, B -> C.", "index": 3}
+{"time_utc": "2026-12-08T15:10:08.866961+00:00", "event": "motion_started", "message": "Aligning above B.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:10.964966+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353577971, 0.156418398, 0.01354409, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:14.965064+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:10:17.215046+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70201", "target": 0.7, "measured": 0.702014684677124}
+{"time_utc": "2026-12-08T15:10:17.240450+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:20.565817+00:00", "event": "motion_started", "message": "Moving B -> C.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:22.616074+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353629798, 0.06780377, 0.029502543, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:25.667195+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:10:27.816998+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00332", "target": 0.0, "measured": 0.003324962453916669}
+{"time_utc": "2026-12-08T15:10:27.841907+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:30.891177+00:00", "event": "move_committed", "message": "Completed 3/15. 12 remaining. Board: {'A': [4, 3], 'B': [], 'C': [2, 1]}", "expected_state": {"A": [4, 3], "B": [], "C": [2, 1]}}
+{"time_utc": "2026-12-08T15:10:30.891536+00:00", "event": "transfer_started", "message": "Transfer 4/15: ring 3, A -> B.", "index": 4}
+{"time_utc": "2026-12-08T15:10:30.918721+00:00", "event": "motion_started", "message": "Aligning above A.", "target": [0.3543335497379303, 0.24262256920337677, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:34.192743+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.3543335497379303, 0.24262256920337677, 0.03961514110088349, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:36.994318+00:00", "event": "jaw_started", "message": "Closing on ring 3. Taught reading: 0.52241.", "target": 0.56}
+{"time_utc": "2026-12-08T15:10:38.994351+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.56369", "target": 0.56, "measured": 0.5636928081512451}
+{"time_utc": "2026-12-08T15:10:39.017227+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.3543335497379303, 0.24262256920337677, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:41.942529+00:00", "event": "motion_started", "message": "Moving A -> B.", "target": [0.3546133041381836, 0.15378642082214355, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:44.017279+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.3546133041381836, 0.15378642082214355, 0.014731131494045258, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:47.243471+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:10:49.245200+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00337", "target": 0.0, "measured": 0.00336565263569355}
+{"time_utc": "2026-12-08T15:10:49.267990+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.3546133041381836, 0.15378642082214355, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:52.522788+00:00", "event": "move_committed", "message": "Completed 4/15. 11 remaining. Board: {'A': [4], 'B': [3], 'C': [2, 1]}", "expected_state": {"A": [4], "B": [3], "C": [2, 1]}}
+{"time_utc": "2026-12-08T15:10:52.523064+00:00", "event": "transfer_started", "message": "Transfer 5/15: ring 1, C -> A.", "index": 5}
+{"time_utc": "2026-12-08T15:10:52.543781+00:00", "event": "motion_started", "message": "Aligning above C.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:54.571828+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353629798, 0.06780377, 0.029502543, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:10:57.619255+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:10:59.868684+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70139", "target": 0.7, "measured": 0.7013915181159973}
+{"time_utc": "2026-12-08T15:10:59.893922+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:02.919506+00:00", "event": "motion_started", "message": "Moving C -> A.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:06.194489+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353657901, 0.238444284, 0.037870625000000005, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:09.020515+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:11:11.272846+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00341", "target": 0.0, "measured": 0.00341099314391613}
+{"time_utc": "2026-12-08T15:11:11.295352+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:14.220071+00:00", "event": "move_committed", "message": "Completed 5/15. 10 remaining. Board: {'A': [4, 1], 'B': [3], 'C': [2]}", "expected_state": {"A": [4, 1], "B": [3], "C": [2]}}
+{"time_utc": "2026-12-08T15:11:14.220354+00:00", "event": "transfer_started", "message": "Transfer 6/15: ring 2, C -> B.", "index": 6}
+{"time_utc": "2026-12-08T15:11:14.244996+00:00", "event": "motion_started", "message": "Aligning above C.", "target": [0.35714525, 0.065480545, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:17.495878+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.35714525, 0.065480545, 0.018038973, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:20.672668+00:00", "event": "jaw_started", "message": "Closing on ring 2. Taught reading: 0.54383.", "target": 0.58}
+{"time_utc": "2026-12-08T15:11:22.645856+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.57998", "target": 0.58, "measured": 0.5799827575683594}
+{"time_utc": "2026-12-08T15:11:22.670757+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.35714525, 0.065480545, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:25.896474+00:00", "event": "motion_started", "message": "Moving C -> B.", "target": [0.36272868514060974, 0.15373924374580383, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:27.947015+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.36272868514060974, 0.15373924374580383, 0.034791046626567845, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:30.898100+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:11:32.895667+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00335", "target": 0.0, "measured": 0.003347051329910755}
+{"time_utc": "2026-12-08T15:11:32.923370+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.36272868514060974, 0.15373924374580383, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:35.872286+00:00", "event": "move_committed", "message": "Completed 6/15. 9 remaining. Board: {'A': [4, 1], 'B': [3, 2], 'C': []}", "expected_state": {"A": [4, 1], "B": [3, 2], "C": []}}
+{"time_utc": "2026-12-08T15:11:35.872602+00:00", "event": "transfer_started", "message": "Transfer 7/15: ring 1, A -> B.", "index": 7}
+{"time_utc": "2026-12-08T15:11:35.896820+00:00", "event": "motion_started", "message": "Aligning above A.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:37.922479+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353657901, 0.238444284, 0.037870625000000005, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:40.772348+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:11:43.072184+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70107", "target": 0.7, "measured": 0.7010660767555237}
+{"time_utc": "2026-12-08T15:11:43.096951+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:46.048005+00:00", "event": "motion_started", "message": "Moving A -> B.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:47.973506+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353577971, 0.156418398, 0.054184090000000004, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:50.645860+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:11:52.847763+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00332", "target": 0.0, "measured": 0.0033226374071091413}
+{"time_utc": "2026-12-08T15:11:52.873218+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:55.523780+00:00", "event": "move_committed", "message": "Completed 7/15. 8 remaining. Board: {'A': [4], 'B': [3, 2, 1], 'C': []}", "expected_state": {"A": [4], "B": [3, 2, 1], "C": []}}
+{"time_utc": "2026-12-08T15:11:55.524158+00:00", "event": "transfer_started", "message": "Transfer 8/15: ring 4, A -> C.", "index": 8}
+{"time_utc": "2026-12-08T15:11:55.547926+00:00", "event": "motion_started", "message": "Aligning above A.", "target": [0.352694124, 0.238988236, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:11:57.523292+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.352694124, 0.238988236, 0.014146999, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:00.774448+00:00", "event": "jaw_started", "message": "Closing on ring 4. Taught reading: 0.33837.", "target": 0.38}
+{"time_utc": "2026-12-08T15:12:02.198122+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.38134", "target": 0.38, "measured": 0.38133949041366577}
+{"time_utc": "2026-12-08T15:12:02.223358+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.352694124, 0.238988236, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:05.526264+00:00", "event": "motion_started", "message": "Moving A -> C.", "target": [0.3516559600830078, 0.06684541702270508, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:08.800234+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.3516559600830078, 0.06684541702270508, 0.010232105851173401, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:12.125071+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:12:13.675026+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00336", "target": 0.0, "measured": 0.003361002542078495}
+{"time_utc": "2026-12-08T15:12:13.700009+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.3516559600830078, 0.06684541702270508, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:17.026109+00:00", "event": "move_committed", "message": "Completed 8/15. 7 remaining. Board: {'A': [], 'B': [3, 2, 1], 'C': [4]}", "expected_state": {"A": [], "B": [3, 2, 1], "C": [4]}}
+{"time_utc": "2026-12-08T15:12:17.026461+00:00", "event": "transfer_started", "message": "Transfer 9/15: ring 1, B -> C.", "index": 9}
+{"time_utc": "2026-12-08T15:12:17.049934+00:00", "event": "motion_started", "message": "Aligning above B.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:19.100749+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353577971, 0.156418398, 0.054184090000000004, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:21.750872+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:12:24.025476+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70116", "target": 0.7, "measured": 0.7011566758155823}
+{"time_utc": "2026-12-08T15:12:24.050181+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:26.727104+00:00", "event": "motion_started", "message": "Moving B -> C.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:28.778059+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353629798, 0.06780377, 0.029502543, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:31.826263+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:12:34.051260+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00362", "target": 0.0, "measured": 0.003617931390181184}
+{"time_utc": "2026-12-08T15:12:34.078430+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:37.101243+00:00", "event": "move_committed", "message": "Completed 9/15. 6 remaining. Board: {'A': [], 'B': [3, 2], 'C': [4, 1]}", "expected_state": {"A": [], "B": [3, 2], "C": [4, 1]}}
+{"time_utc": "2026-12-08T15:12:37.101707+00:00", "event": "transfer_started", "message": "Transfer 10/15: ring 2, B -> A.", "index": 10}
+{"time_utc": "2026-12-08T15:12:37.125874+00:00", "event": "motion_started", "message": "Aligning above B.", "target": [0.36272868514060974, 0.15373924374580383, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:39.176826+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.36272868514060974, 0.15373924374580383, 0.034791046626567845, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:42.127518+00:00", "event": "jaw_started", "message": "Closing on ring 2. Taught reading: 0.54383.", "target": 0.58}
+{"time_utc": "2026-12-08T15:12:44.177615+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.57946", "target": 0.58, "measured": 0.579456090927124}
+{"time_utc": "2026-12-08T15:12:44.201859+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.36272868514060974, 0.15373924374580383, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:47.152527+00:00", "event": "motion_started", "message": "Moving B -> A.", "target": [0.357635915, 0.242304623, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:49.202719+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.357635915, 0.242304623, 0.019129924, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:52.331518+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:12:54.328445+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00323", "target": 0.0, "measured": 0.003233119146898389}
+{"time_utc": "2026-12-08T15:12:54.352089+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.357635915, 0.242304623, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:12:57.555937+00:00", "event": "move_committed", "message": "Completed 10/15. 5 remaining. Board: {'A': [2], 'B': [3], 'C': [4, 1]}", "expected_state": {"A": [2], "B": [3], "C": [4, 1]}}
+{"time_utc": "2026-12-08T15:12:57.556354+00:00", "event": "transfer_started", "message": "Transfer 11/15: ring 1, C -> A.", "index": 11}
+{"time_utc": "2026-12-08T15:12:57.578519+00:00", "event": "motion_started", "message": "Aligning above C.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:00.853968+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353629798, 0.06780377, 0.029502543, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:03.877779+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:13:06.129502+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70207", "target": 0.7, "measured": 0.7020716667175293}
+{"time_utc": "2026-12-08T15:13:06.153295+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:09.204498+00:00", "event": "motion_started", "message": "Moving C -> A.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:12.455094+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353657901, 0.238444284, 0.037870625000000005, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:15.329234+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:13:17.629567+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00323", "target": 0.0, "measured": 0.0032261437736451626}
+{"time_utc": "2026-12-08T15:13:17.653506+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:20.606069+00:00", "event": "move_committed", "message": "Completed 11/15. 4 remaining. Board: {'A': [2, 1], 'B': [3], 'C': [4]}", "expected_state": {"A": [2, 1], "B": [3], "C": [4]}}
+{"time_utc": "2026-12-08T15:13:20.606338+00:00", "event": "transfer_started", "message": "Transfer 12/15: ring 3, B -> C.", "index": 12}
+{"time_utc": "2026-12-08T15:13:20.630353+00:00", "event": "motion_started", "message": "Aligning above B.", "target": [0.3546133041381836, 0.15378642082214355, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:22.606233+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.3546133041381836, 0.15378642082214355, 0.014731131494045258, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:26.105675+00:00", "event": "jaw_started", "message": "Closing on ring 3. Taught reading: 0.52241.", "target": 0.56}
+{"time_utc": "2026-12-08T15:13:28.130322+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.56162", "target": 0.56, "measured": 0.5616245865821838}
+{"time_utc": "2026-12-08T15:13:28.154350+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.3546133041381836, 0.15378642082214355, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:31.381936+00:00", "event": "motion_started", "message": "Moving B -> C.", "target": [0.3503950238227844, 0.07068423926830292, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:33.381392+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.3503950238227844, 0.07068423926830292, 0.031832123048305516, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:36.381467+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:13:38.305056+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00352", "target": 0.0, "measured": 0.0035237628035247326}
+{"time_utc": "2026-12-08T15:13:38.330790+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.3503950238227844, 0.07068423926830292, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:41.331567+00:00", "event": "move_committed", "message": "Completed 12/15. 3 remaining. Board: {'A': [2, 1], 'B': [], 'C': [4, 3]}", "expected_state": {"A": [2, 1], "B": [], "C": [4, 3]}}
+{"time_utc": "2026-12-08T15:13:41.331832+00:00", "event": "transfer_started", "message": "Transfer 13/15: ring 1, A -> B.", "index": 13}
+{"time_utc": "2026-12-08T15:13:41.359836+00:00", "event": "motion_started", "message": "Aligning above A.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:44.509156+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353657901, 0.238444284, 0.037870625000000005, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:47.357261+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:13:49.632915+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70150", "target": 0.7, "measured": 0.7015031576156616}
+{"time_utc": "2026-12-08T15:13:49.656936+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353657901, 0.238444284, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:52.582739+00:00", "event": "motion_started", "message": "Moving A -> B.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:54.534749+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353577971, 0.156418398, 0.01354409, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:13:58.457891+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:14:00.608441+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00298", "target": 0.0, "measured": 0.0029761905316263437}
+{"time_utc": "2026-12-08T15:14:00.632595+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:03.911150+00:00", "event": "move_committed", "message": "Completed 13/15. 2 remaining. Board: {'A': [2], 'B': [1], 'C': [4, 3]}", "expected_state": {"A": [2], "B": [1], "C": [4, 3]}}
+{"time_utc": "2026-12-08T15:14:03.911384+00:00", "event": "transfer_started", "message": "Transfer 14/15: ring 2, A -> C.", "index": 14}
+{"time_utc": "2026-12-08T15:14:03.933285+00:00", "event": "motion_started", "message": "Aligning above A.", "target": [0.357635915, 0.242304623, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:05.961580+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.357635915, 0.242304623, 0.019129924, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:09.111081+00:00", "event": "jaw_started", "message": "Closing on ring 2. Taught reading: 0.54383.", "target": 0.58}
+{"time_utc": "2026-12-08T15:14:11.108335+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.57960", "target": 0.58, "measured": 0.5796037912368774}
+{"time_utc": "2026-12-08T15:14:11.135421+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.357635915, 0.242304623, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:14.334785+00:00", "event": "motion_started", "message": "Moving A -> C.", "target": [0.35714525, 0.065480545, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:17.659262+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.35714525, 0.065480545, 0.058678973, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:20.235737+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:14:22.260168+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00379", "target": 0.0, "measured": 0.003786504501476884}
+{"time_utc": "2026-12-08T15:14:22.284977+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.35714525, 0.065480545, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:24.887141+00:00", "event": "move_committed", "message": "Completed 14/15. 1 remaining. Board: {'A': [], 'B': [1], 'C': [4, 3, 2]}", "expected_state": {"A": [], "B": [1], "C": [4, 3, 2]}}
+{"time_utc": "2026-12-08T15:14:24.887390+00:00", "event": "transfer_started", "message": "Transfer 15/15: ring 1, B -> C.", "index": 15}
+{"time_utc": "2026-12-08T15:14:24.909297+00:00", "event": "motion_started", "message": "Aligning above B.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:27.009984+00:00", "event": "motion_started", "message": "Lowering to pickup.", "target": [0.353577971, 0.156418398, 0.01354409, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:30.985302+00:00", "event": "jaw_started", "message": "Closing on ring 1. Taught reading: 0.70123.", "target": 0.7}
+{"time_utc": "2026-12-08T15:14:33.260611+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.70153", "target": 0.7, "measured": 0.7015275359153748}
+{"time_utc": "2026-12-08T15:14:33.285524+00:00", "event": "motion_started", "message": "Lifting from pickup.", "target": [0.353577971, 0.156418398, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:36.611316+00:00", "event": "motion_started", "message": "Moving B -> C.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:38.661961+00:00", "event": "motion_started", "message": "Lowering to seat.", "target": [0.353629798, 0.06780377, 0.070142543, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:41.138027+00:00", "event": "jaw_started", "message": "Releasing the seated piece.", "target": 0.0}
+{"time_utc": "2026-12-08T15:14:43.389375+00:00", "event": "jaw_feedback", "message": "Jaw feedback: 0.00333", "target": 0.0, "measured": 0.00332728773355484}
+{"time_utc": "2026-12-08T15:14:43.411092+00:00", "event": "motion_started", "message": "Retreating vertically.", "target": [0.353629798, 0.06780377, 0.187265038, -162.937225, 2.703155, 178.792282], "speed_m_s": 0.07}
+{"time_utc": "2026-12-08T15:14:45.836911+00:00", "event": "move_committed", "message": "Completed 15/15. 0 remaining. Board: {'A': [], 'B': [], 'C': [4, 3, 2, 1]}", "expected_state": {"A": [], "B": [], "C": [4, 3, 2, 1]}}
+{"time_utc": "2026-12-08T15:14:45.837207+00:00", "event": "run_completed", "message": "15 transfers complete. Arm above C.", "expected_state": {"A": [], "B": [], "C": [4, 3, 2, 1]}}

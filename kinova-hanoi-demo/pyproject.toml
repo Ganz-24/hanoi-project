@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinova-hanoi"
+version = "0.1.0"
+description = "Tower of Hanoi planning and calibrated Kinova Gen3 execution"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hanoi = "kinova_hanoi.cli:main"
+hanoi-lab-bridge = "kinova_hanoi.lab_bridge:main"
+
+[tool.setuptools.packages.find]
+include = ["kinova_hanoi*"]
+
+[tool.setuptools.package-data]
+kinova_hanoi = ["profiles/*.json"]
